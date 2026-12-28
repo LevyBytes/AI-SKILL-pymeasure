@@ -1,6 +1,6 @@
 # Coding Standards
 
-Covers: Coding Standards; Contributing.
+Contents: Coding Standards; Contributing.
 
 ## Coding Standards
 

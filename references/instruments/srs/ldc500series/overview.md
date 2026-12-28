@@ -1,6 +1,6 @@
 # pymeasure.instruments.srs.ldc500series.LDC500Series
 
-Covers: LDC500 Series Laser-diode Controllers, SR830 Lock-in Amplifier, and SR570 Lock-in Amplifier.
+Contents: LDC500 Series Laser-diode Controllers, SR830 Lock-in Amplifier, and SR570 Lock-in Amplifier.
 
 ## LDC500 Series Laser-diode Controllers
 

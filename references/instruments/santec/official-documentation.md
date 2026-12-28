@@ -5,7 +5,7 @@
 - [Santec TSL-570 Tunable Laser](https://pymeasure.readthedocs.io/en/latest/api/instruments/santec/tsl570.html)
 - [Santec TSL-550 Tunable Laser](https://pymeasure.readthedocs.io/en/latest/api/instruments/santec/tsl550.html)
 
-Covers: Santec; Santec TSL-570 Tunable Laser; Santec TSL-550 Tunable Laser; Santec TSL-500 Series Tunable Laser; Thorlabs; Thorlabs Pro 8000 modular laser driver; Thorlabs PM100USB Powermeter; Thorlabs MBX Series Modulator Bias Controllers; Fluke; Fluke 7341 Temperature bath.
+Contents: Santec; Santec TSL-570 Tunable Laser; Santec TSL-550 Tunable Laser; Santec TSL-500 Series Tunable Laser; Thorlabs; Thorlabs Pro 8000 modular laser driver; Thorlabs PM100USB Powermeter; Thorlabs MBX Series Modulator Bias Controllers; Fluke; Fluke 7341 Temperature bath.
 
 ## Santec
 

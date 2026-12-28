@@ -1,6 +1,6 @@
 # pymeasure.instruments.thyracont.smartline_v2.SmartlineV2
 
-Covers: Smartline V2 Transmitter Series; Thyracont; Smartline V1 Transmitter Series; ILX Lighwave LDP3811; ILX Lightwave; Racal-Dana 1992 Universal Counter; Racal-Dana.
+Contents: Smartline V2 Transmitter Series; Thyracont; Smartline V1 Transmitter Series; ILX Lighwave LDP3811; ILX Lightwave; Racal-Dana 1992 Universal Counter; Racal-Dana.
 
 ## Smartline V2 Transmitter Series
 

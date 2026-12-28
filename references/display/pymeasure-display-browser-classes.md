@@ -1,6 +1,6 @@
 # pymeasure.display - Browser classes
 
-Covers: pymeasure.display; Console class; Plotter class; Manager classes.
+Contents: pymeasure.display; Console class; Plotter class; Manager classes.
 
 ## pymeasure.display
 

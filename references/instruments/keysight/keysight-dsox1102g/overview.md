@@ -1,6 +1,6 @@
 # pymeasure.instruments.keysight.KeysightDSOX1102G
 
-Covers: Keysight DSOX1102G Oscilloscope; Keysight PNA Vector Network Analyzers.
+Contents: Keysight DSOX1102G Oscilloscope; Keysight PNA Vector Network Analyzers.
 
 ## Keysight DSOX1102G Oscilloscope
 

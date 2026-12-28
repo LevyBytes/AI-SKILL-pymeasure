@@ -1,6 +1,6 @@
 # pymeasure.instruments.parker.ParkerGV6
 
-Covers: Parker GV6 Servo Motor Controller; Parker; AMI; AMI 430 Power Supply; BK Precision; BK Precision 9130B DC Power Supply; Proterial; ROD-4 MFC Controller; Attocube; Attocube ANC300 Motion Controller; Generic Instrument Types Mixins.
+Contents: Parker GV6 Servo Motor Controller; Parker; AMI; AMI 430 Power Supply; BK Precision; BK Precision 9130B DC Power Supply; Proterial; ROD-4 MFC Controller; Attocube; Attocube ANC300 Motion Controller; Generic Instrument Types Mixins.
 
 ## Parker GV6 Servo Motor Controller
 

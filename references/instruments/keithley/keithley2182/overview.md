@@ -1,6 +1,6 @@
 # pymeasure.instruments.keithley.Keithley2182
 
-Covers: Keithley 2182 Nanovoltmeter; Keithley 2700 MultiMeter/Switch System.
+Contents: Keithley 2182 Nanovoltmeter; Keithley 2700 MultiMeter/Switch System.
 
 ## Keithley 2182 Nanovoltmeter
 

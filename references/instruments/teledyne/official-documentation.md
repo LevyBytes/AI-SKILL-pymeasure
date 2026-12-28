@@ -4,7 +4,7 @@
 - [Teledyne T3AFG Arbitrary Waveform Generator](https://pymeasure.readthedocs.io/en/latest/api/instruments/teledyne/teledyneT3AFG.html)
 - [Teledyne Oscilloscope base classes](https://pymeasure.readthedocs.io/en/latest/api/instruments/teledyne/teledyne_bases.html)
 
-Covers: Teledyne; Teledyne T3AFG Arbitrary Waveform Generator.
+Contents: Teledyne; Teledyne T3AFG Arbitrary Waveform Generator.
 
 ## Teledyne
 

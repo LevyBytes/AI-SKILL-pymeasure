@@ -1,6 +1,6 @@
 # pymeasure.instruments.spellmanhv.SpellmanXRV
 
-Covers: Spellman XRV High Voltage Power Supply; Spellman HV.
+Contents: Spellman XRV High Voltage Power Supply; Spellman HV.
 
 ## Spellman XRV High Voltage Power Supply
 

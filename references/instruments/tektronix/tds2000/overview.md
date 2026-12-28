@@ -1,6 +1,6 @@
 # pymeasure.instruments.tektronix.TDS2000
 
-Covers: TDS2000 Oscilloscope; Tektronix; AFG3152C Arbitrary function generator; Rigol DG800 waveform generator; Rigol.
+Contents: TDS2000 Oscilloscope; Tektronix; AFG3152C Arbitrary function generator; Rigol DG800 waveform generator; Rigol.
 
 ## TDS2000 Oscilloscope
 

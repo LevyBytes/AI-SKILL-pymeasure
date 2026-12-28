@@ -1,6 +1,6 @@
 # pymeasure.instruments.agilent.AgilentE4980
 
-Covers: Agilent E4980 LCR Meter; Agilent.
+Contents: Agilent E4980 LCR Meter; Agilent.
 
 ## Agilent E4980 LCR Meter
 

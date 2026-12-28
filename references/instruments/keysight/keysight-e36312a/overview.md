@@ -1,6 +1,6 @@
 # pymeasure.instruments.keysight.KeysightE36312A
 
-Includes coverage for: Keysight E36312A Triple Output Power Supply; Keysight N5776C Power Supply.
+Contents: Keysight E36312A Triple Output Power Supply; Keysight N5776C Power Supply.
 
 ## Keysight E36312A Triple Output Power Supply
 

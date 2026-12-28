@@ -3,7 +3,7 @@
 - [Anaheim Automation](https://pymeasure.readthedocs.io/en/latest/api/instruments/anaheimautomation/index.html)
 - [DP-Series Step Motor Controller](https://pymeasure.readthedocs.io/en/latest/api/instruments/anaheimautomation/dpseriesstepmotorcontroller.html)
 
-Covers: Anaheim Automation; DP-Series Step Motor Controller; EURO TEST; Euro Test HPP120256 High Voltage Power Supply.
+Contents: Anaheim Automation; DP-Series Step Motor Controller; EURO TEST; Euro Test HPP120256 High Voltage Power Supply.
 
 ## Anaheim Automation
 

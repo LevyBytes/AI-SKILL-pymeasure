@@ -1,6 +1,6 @@
 # pymeasure.display.widgets.browser_widget.BrowserWidget
 
-Covers: Widget classes; Log classes; Curves classes; Browser classes.
+Contents: Widget classes; Log classes; Curves classes; Browser classes.
 
 ## Widget classes
 

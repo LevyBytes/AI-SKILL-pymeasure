@@ -1,6 +1,6 @@
 # pymeasure.instruments.aimtti.ld400p.LD400P
 
-Covers: Aim-TTi Electronic Loads; Aim-TTI; Aim-TTI PL Series Power Supplies; MKS Instruments Abstract Instrument; MKS Instruments 937B Vacuum Gauge Controller; MKS Instruments; MKS Instruments 974B Vacuum Pressure Transducer; Danfysik; Danfysik 8500 Power Supply; Resource Manager.
+Contents: Aim-TTi Electronic Loads; Aim-TTI; Aim-TTI PL Series Power Supplies; MKS Instruments Abstract Instrument; MKS Instruments 937B Vacuum Gauge Controller; MKS Instruments; MKS Instruments 974B Vacuum Pressure Transducer; Danfysik; Danfysik 8500 Power Supply; Resource Manager.
 
 ## Aim-TTi Electronic Loads
 

@@ -20,7 +20,7 @@
 - [Keithley DAQ6510 Data Acquisition Logging Multimeter System](https://pymeasure.readthedocs.io/en/latest/api/instruments/keithley/keithleyDAQ6510.html)
 - [Keithley 4200A-SCS parameter analyzer](https://pymeasure.readthedocs.io/en/latest/api/instruments/keithley/keithley4200.html)
 
-Covers: Keithley; Keithley 2000 Multimeter.
+Contents: Keithley; Keithley 2000 Multimeter.
 
 ## Keithley
 

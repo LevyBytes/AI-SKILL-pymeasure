@@ -14,7 +14,7 @@
 - [Support class for legacy HP devices](https://pymeasure.readthedocs.io/en/latest/api/instruments/hp/hplegacyinstrument.html)
 - [HP System Power Supplies HP663XA](https://pymeasure.readthedocs.io/en/latest/api/instruments/hp/hpsystempsu.html)
 
-Covers: HP Signal generator HP8657B; HP System Power Supplies HP663XA.
+Contents: HP Signal generator HP8657B; HP System Power Supplies HP663XA.
 
 ## HP Signal generator HP8657B
 
@@ -52,7 +52,7 @@ This implementation is currently used for these instruments, which lack SCPI sup
 - HP3478A Digital Multimeter
 - HP6632/33/34A System power supply
 
-Covers: Hewlett Packard; HP 8753E Vector Network Analyzer.
+Contents: Hewlett Packard; HP 8753E Vector Network Analyzer.
 
 ## Hewlett Packard
 

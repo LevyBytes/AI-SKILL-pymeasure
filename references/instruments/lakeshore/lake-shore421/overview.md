@@ -1,6 +1,6 @@
 # pymeasure.instruments.lakeshore.LakeShore421
 
-Covers: Lake Shore 421 Gaussmeter; Lake Shore 331 Temperature Controller.
+Contents: Lake Shore 421 Gaussmeter; Lake Shore 331 Temperature Controller.
 
 ## Lake Shore 421 Gaussmeter
 

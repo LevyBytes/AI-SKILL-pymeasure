@@ -1,6 +1,6 @@
 # pymeasure.instruments.keithley.Keithley2510
 
-Covers: Keithley 2510 TEC SourceMeter and Keithley 6221 AC and DC Current Source.
+Contents: Keithley 2510 TEC SourceMeter and Keithley 6221 AC and DC Current Source.
 
 ## Keithley 2510 TEC SourceMeter
 

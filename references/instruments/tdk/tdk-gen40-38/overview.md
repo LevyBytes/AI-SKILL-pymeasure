@@ -1,6 +1,6 @@
 # pymeasure.instruments.tdk.tdk_gen40_38.TDK_Gen40_38
 
-Covers: TDK Lambda Genesys 40-38 DC power supply; TDK Lambda Genesys 80-65 DC power supply; TDK Lambda.
+Contents: TDK Lambda Genesys 40-38 DC power supply; TDK Lambda Genesys 80-65 DC power supply; TDK Lambda.
 
 ## TDK Lambda Genesys 40-38 DC power supply
 

@@ -3,7 +3,7 @@
 - [Pendulum](https://pymeasure.readthedocs.io/en/latest/api/instruments/pendulum/index.html)
 - [Pendulum CNT91 frequency counter](https://pymeasure.readthedocs.io/en/latest/api/instruments/pendulum/cnt91.html)
 
-Covers: Pendulum; Pendulum CNT91 frequency counter.
+Contents: Pendulum; Pendulum CNT91 frequency counter.
 
 ## Pendulum
 

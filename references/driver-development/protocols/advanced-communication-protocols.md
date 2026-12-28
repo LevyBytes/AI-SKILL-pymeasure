@@ -1,6 +1,6 @@
 # Advanced communication protocols
 
-Covers: Advanced communication protocols; Writing tests; Adding instruments.
+Contents: Advanced communication protocols; Writing tests; Adding instruments.
 
 ## Advanced communication protocols
 

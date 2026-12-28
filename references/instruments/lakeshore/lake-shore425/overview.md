@@ -1,6 +1,6 @@
 # pymeasure.instruments.lakeshore.LakeShore425
 
-Covers: Lake Shore 425 Gaussmeter; Lake Shore 211 Temperature Monitor; Lake Shore 224 Temperature Monitor; Lake Shore Cryogenics; Lake Shore 3xx Temperature Controller.
+Contents: Lake Shore 425 Gaussmeter; Lake Shore 211 Temperature Monitor; Lake Shore 224 Temperature Monitor; Lake Shore Cryogenics; Lake Shore 3xx Temperature Controller.
 
 ## Lake Shore 425 Gaussmeter
 

@@ -1,6 +1,6 @@
 # Making a measurement
 
-Covers: Making a measurement; Tutorials.
+Contents: Making a measurement; Tutorials.
 
 ## Making a measurement
 

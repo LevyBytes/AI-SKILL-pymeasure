@@ -3,7 +3,7 @@
 - [Active Technologies](https://pymeasure.readthedocs.io/en/latest/api/instruments/activetechnologies/index.html)
 - [Active Technologies AWG-401x 1.2GS/s Arbitrary Waveform Generator](https://pymeasure.readthedocs.io/en/latest/api/instruments/activetechnologies/AWG401x.html)
 
-Covers: Active Technologies; Active Technologies AWG-401x 1.2GS/s Arbitrary Waveform Generator; Heidenhain ND287 Position Display Unit; Heidenhain; YAR fiber amplifier series; IPG Photonics; Comedi data acquisition.
+Contents: Active Technologies; Active Technologies AWG-401x 1.2GS/s Arbitrary Waveform Generator; Heidenhain ND287 Position Display Unit; Heidenhain; YAR fiber amplifier series; IPG Photonics; Comedi data acquisition.
 
 ## Active Technologies
 

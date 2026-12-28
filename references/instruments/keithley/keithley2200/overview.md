@@ -1,6 +1,6 @@
 # pymeasure.instruments.keithley.Keithley2200
 
-Covers: Keithley 2200 Series Power Supplies; Keithley DAQ6510 Data Acquisition Logging Multimeter System.
+Contents: Keithley 2200 Series Power Supplies; Keithley DAQ6510 Data Acquisition Logging Multimeter System.
 
 ## Keithley 2200 Series Power Supplies
 

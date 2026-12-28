@@ -1,6 +1,6 @@
 # pymeasure.instruments.tcpowerconversion.CXN
 
-Covers: T&C Power Conversion AG Series Plasma Generator CXN; T&C Power Conversion.
+Contents: T&C Power Conversion AG Series Plasma Generator CXN; T&C Power Conversion.
 
 ## T&C Power Conversion AG Series Plasma Generator CXN
 

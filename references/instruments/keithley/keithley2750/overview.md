@@ -1,6 +1,6 @@
 # pymeasure.instruments.keithley.Keithley2750
 
-Covers: Keithley 2750 Multimeter/Switch System; Keithley 2306 Dual Channel Battery/Charger Simulator; Keithley 6517B Electrometer.
+Contents: Keithley 2750 Multimeter/Switch System; Keithley 2306 Dual Channel Battery/Charger Simulator; Keithley 6517B Electrometer.
 
 ## Keithley 2750 Multimeter/Switch System
 

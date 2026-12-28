@@ -4,7 +4,7 @@
 - [Advantest R3767CG Vector Network Analyzer](https://pymeasure.readthedocs.io/en/latest/api/instruments/advantest/advantestR3767CG.html)
 - [Advantest R6245/R6246 DC Voltage/Current Sources/Monitors](https://pymeasure.readthedocs.io/en/latest/api/instruments/advantest/advantestR624X.html)
 
-Covers: Advantest; Advantest R3767CG Vector Network Analyzer.
+Contents: Advantest; Advantest R3767CG Vector Network Analyzer.
 
 ## Advantest
 

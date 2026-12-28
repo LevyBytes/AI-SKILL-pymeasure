@@ -1,6 +1,6 @@
 # pymeasure.instruments.keysight.KeysightE3631A
 
-Covers: APIs for Keysight E3631A Triple Output Power Supply; Keysight N5767A Power Supply.
+Contents: APIs for Keysight E3631A Triple Output Power Supply; Keysight N5767A Power Supply.
 
 ## Keysight E3631A Triple Output Power Supply
 

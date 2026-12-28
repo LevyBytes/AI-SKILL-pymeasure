@@ -1,6 +1,6 @@
 # Introduction
 
-Covers: Introduction; Quick start.
+Contents: Introduction; Quick start.
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # pymeasure.instruments.siglenttechnologies.SDS1072CML
 
-Covers: Siglent SDS1072CML Oscilloscope; Siglent SPD1305X Power Supply.
+Contents: Siglent SDS1072CML Oscilloscope; Siglent SPD1305X Power Supply.
 
 ## Siglent SDS1072CML Oscilloscope
 

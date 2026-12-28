@@ -1,6 +1,6 @@
 # pymeasure.display.thread.StoppableQThread
 
-Covers: Thread classes; Qt classes; Listeners classes; Inputs classes.
+Contents: Thread classes; Qt classes; Listeners classes; Inputs classes.
 
 ## Thread classes
 

@@ -1,6 +1,6 @@
 # pymeasure.instruments.siglenttechnologies.SPD1168X
 
-Covers: Siglent SPD1168X Power Supply; Siglent Technologies; Siglent Technologies Base Class; Siglent SDS1000XHD Oscilloscope.
+Contents: Siglent SPD1168X Power Supply; Siglent Technologies; Siglent Technologies Base Class; Siglent SDS1000XHD Oscilloscope.
 
 ## Siglent SPD1168X Power Supply
 

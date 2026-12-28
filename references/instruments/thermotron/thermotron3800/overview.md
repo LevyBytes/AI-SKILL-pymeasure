@@ -1,6 +1,6 @@
 # pymeasure.instruments.thermotron.Thermotron3800
 
-Covers: Thermotron 3800 Oven; Thermotron; Delta Elektronica SM7045D Power source; Delta Elektronika; PTW Freiburg; PTW UNIDOS Tango/Romeo dosemeters; PTW DIAMENTOR DAP dosemeters; Anapico; Anapico APSIN12G Signal Generator; FormFactor; FormFactor Velox Wafer Prober.
+Contents: Thermotron 3800 Oven; Thermotron; Delta Elektronica SM7045D Power source; Delta Elektronika; PTW Freiburg; PTW UNIDOS Tango/Romeo dosemeters; PTW DIAMENTOR DAP dosemeters; Anapico; Anapico APSIN12G Signal Generator; FormFactor; FormFactor Velox Wafer Prober.
 
 ## Thermotron 3800 Oven
 

@@ -1,6 +1,6 @@
 # pymeasure.experiment
 
-Covers: pymeasure.experiment; Results class; Procedure class; Experiment class; Worker class; Listener class.
+Contents: pymeasure.experiment; Results class; Procedure class; Experiment class; Worker class; Listener class.
 
 ## pymeasure.experiment
 
