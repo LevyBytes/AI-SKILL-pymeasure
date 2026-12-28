@@ -1,9 +1,9 @@
 ---
 name: pymeasure
 description: "Use when working with PyMeasure scientific measurement, instrument control and experiment automation: Instrument/Channel APIs, instrument drivers, dynamic properties and validators, VISA/serial/Prologix adapters, Procedures, Parameters, Experiments, Workers, Results, plotting, Qt windows or measurement sequencing. Not for raw PyVISA alone, unrelated instrument libraries or general Python."
-license: Apache-2.0
+license: MIT OR Apache-2.0
 metadata:
-  last-updated: "2026-10-22"
+  last-updated: "2026-12-28"
 ---
 
 # Context Router

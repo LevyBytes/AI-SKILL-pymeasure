@@ -2,7 +2,7 @@
 
 ![PyMeasure agent skill: Instruments + Drivers, Procedures + Results, Qt + Sequencing](.github/readme-banner.svg)
 
-PyMeasure documentation, structured as 6,987 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
+PyMeasure documentation, structured as 6,293 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
 ## Scope
 
@@ -12,16 +12,16 @@ This skill covers laboratory measurements in Python with PyMeasure: instrument d
 
 | Area | Pages | Covers |
 | --- | ---: | --- |
-| [Getting started](references/getting-started/INDEX.md), [related projects](references/about/INDEX.md) | 12 | Installing with pip or conda, installing VISA, checking the version, a quick start |
-| [Connections](references/connections/INDEX.md), [adapter APIs](references/adapters/INDEX.md) | 77 | Connecting to an instrument, connection settings, VISA, serial, Prologix, protocol and fake adapters |
-| [Measurement procedures](references/measurement-procedures/INDEX.md), [experiment APIs](references/experiment/INDEX.md) | 120 | From a script to a Procedure, an IV measurement tutorial, metadata, logs, Parameters, Results, Workers, listeners, experiments in notebooks |
-| [Graphical measurements](references/graphical-measurements/INDEX.md), [display APIs](references/display/INDEX.md) | 309 | ManagedWindow, queue and abort, dock layouts, plot options, the sequencer, the estimator, the plotter, the console, browser, curves, inputs and widgets |
-| [Driver development](references/driver-development/INDEX.md) | 72 | Instrument design, properties with validators, channels, protocol tests, the test generator and helpers |
-| [Instrument APIs](references/instruments/INDEX.md) | 6,287 | Drivers for more than 60 manufacturers and over 400 instrument and channel classes, down to each property and method, plus the base classes, channels, validators and fake instruments |
-| [Contributing to PyMeasure](references/development/INDEX.md) | 13 | Coding standards, docstrings, unit testing, using the development version, pull requests |
-| [Release history](references/release-history/INDEX.md) | 96 | Changes from 0.1.0 to 0.16.0 and upcoming changes, for version-specific behavior and migration |
+| [Getting started](references/getting-started/INDEX.md), [related projects](references/about/INDEX.md) | 10 | Installing with pip or conda, installing VISA, checking the version, a quick start |
+| [Connections](references/connections/INDEX.md), [adapter APIs](references/adapters/INDEX.md) | 69 | Connecting to an instrument, connection settings, VISA, serial, Prologix, protocol and fake adapters |
+| [Measurement procedures](references/measurement-procedures/INDEX.md), [experiment APIs](references/experiment/INDEX.md) | 97 | From a script to a Procedure, an IV measurement tutorial, metadata, logs, Parameters, Results, Workers, listeners, experiments in notebooks |
+| [Graphical measurements](references/graphical-measurements/INDEX.md), [display APIs](references/display/INDEX.md) | 230 | ManagedWindow, queue and abort, dock layouts, plot options, the sequencer, the estimator, the plotter, the console, browser, curves, inputs and widgets |
+| [Driver development](references/driver-development/INDEX.md) | 65 | Instrument design, properties with validators, channels, protocol tests, the test generator and helpers |
+| [Instrument APIs](references/instruments/INDEX.md) | 5,748 | Drivers for more than 60 manufacturers and over 400 instrument and channel classes, down to each property and method, plus the base classes, channels, validators and fake instruments |
+| [Contributing to PyMeasure](references/development/INDEX.md) | 12 | Coding standards, docstrings, unit testing, using the development version, pull requests |
+| [Release history](references/release-history/INDEX.md) | 62 | Changes from 0.1.0 to 0.16.0 and upcoming changes, for version-specific behavior and migration |
 
-Match the driver, interface, firmware, physical units and allowed values to the instrument in use, and confirm each measurement on the target hardware.
+Interfaces, firmware, physical units and allowed values differ between instruments, so a measurement is confirmed on the hardware in use.
 
 ## Example Queries
 
@@ -324,4 +324,7 @@ Pull requests are accepted from approved contributors. Open an issue that descri
 
 The reference pages are interpreted from the [official documentation](https://pymeasure.readthedocs.io/en/latest/). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
+PyMeasure Agent Skill is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Copyright (c) 2026 David Levy (LevyBytes) and the PyMeasure Agent Skill contributors. Required notices are in [NOTICE](NOTICE).
+
+This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
